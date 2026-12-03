@@ -1,0 +1,2 @@
+# Build output: main.ts writes out/ on every run; the grader regenerates it.
+out/
